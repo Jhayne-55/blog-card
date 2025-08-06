@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4D04E;
+    height: 96vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.blogCard{
+    height: 33rem;
+    width: 24rem;
+    background-color: white;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #111111;
+    box-shadow: 8px 8px 0 rgb(0, 0, 0);
+
+}
+.blogCard button{
+    background-color: #F4D04E;
+    color: #111111;
+    padding: 4px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-top: 24px;
+    outline: none;
+    border: none;
+}
+.blogCard  h6{
+    color: #111111;
+    font-size: 14px;
+    padding: 12px 0;
+}
+.blogCard h2{
+    font-size: 24px;
+    color: #111111;
+    padding: 12px 0;
+}
+.blogCard p{
+    font-size: 16px;
+    color: #6B6B6B;
+    padding: 12px 0;
+    line-height: 150%;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    margin: 12px 0;
+}
+.profile h5{
+    padding:  8px;
+    font-size: 14px;
+}
+@media (max-width:480px) {
+    .blogCard{
+        width: 327px;
+        height: 501px;
+    }
+    .blogCardimg{
+        width: 279px;
+    height: 200px;
+    }
+    .blogCard h2{
+        font-size: 20px;
+        padding: 10px 0;
+    }
+    .blogCard p{
+        font-size: 14px;
+        padding: 10px 0;
+    }
+    .profile{
+        margin: 10px 0;
+    }
+}
